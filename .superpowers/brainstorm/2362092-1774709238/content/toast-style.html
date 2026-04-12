@@ -1,0 +1,37 @@
+<h2>複製成功回饋提示</h2>
+<p class="subtitle">點擊後顯示什麼樣的回饋？</p>
+
+<div class="options">
+
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Toast 通知（右下角浮現）</h3>
+      <div style="margin-top:10px;display:inline-block;background:#1e3a5f;color:#7eb3e0;padding:8px 16px;border-radius:8px;font-size:13px;border-left:3px solid #4a9eff">
+        ✓ 已複製「愛你」
+      </div>
+      <p style="margin-top:8px">從右下角滑入，1.5 秒後自動消失</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>按鈕原地變色</h3>
+      <div style="margin-top:10px;display:flex;gap:12px;align-items:center">
+        <div style="background:#0d1b2a;padding:8px 12px;border-radius:6px;font-size:12px;color:#5a6478">複製歌名 →</div>
+        <div style="background:rgba(30,95,50,0.9);color:#8fc96e;padding:8px 12px;border-radius:6px;font-size:12px">✓ 已複製！</div>
+      </div>
+      <p style="margin-top:8px">按鈕本身變成綠色「✓ 已複製！」，0.8 秒後恢復</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>兩者都要（按鈕變色 + Toast）</h3>
+      <p>按鈕立即給反應，Toast 做更明顯的確認</p>
+    </div>
+  </div>
+
+</div>

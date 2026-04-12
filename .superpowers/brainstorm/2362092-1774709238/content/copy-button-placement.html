@@ -1,0 +1,73 @@
+<h2>「複製歌名」按鈕位置</h2>
+<p class="subtitle">選一個你覺得最直覺的位置</p>
+
+<div class="cards">
+
+  <!-- Option A -->
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding:16px;background:#0d1b2a;border-radius:8px;font-family:sans-serif">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px">
+        <div>
+          <span style="font-size:11px;background:#1e3a5f;color:#7eb3e0;padding:2px 8px;border-radius:10px">女歌手</span>
+          <span style="font-size:11px;background:#2d4a1e;color:#8fc96e;padding:2px 8px;border-radius:10px;margin-left:4px">熟</span>
+        </div>
+        <button style="font-size:11px;background:#1e3a5f;color:#7eb3e0;border:none;border-radius:6px;padding:3px 8px;cursor:pointer">複製</button>
+      </div>
+      <div style="font-size:16px;font-weight:bold;color:#e8eaf0;margin-bottom:4px">愛你</div>
+      <div style="font-size:12px;color:#8892a4">王心凌</div>
+      <div style="display:flex;justify-content:space-between;margin-top:8px;font-size:11px;color:#5a6478">
+        <span>更新：2024/01</span>
+        <a style="color:#7eb3e0">播放/連結</a>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A. 右上角</h3>
+      <p>與標籤同排，不佔額外空間</p>
+    </div>
+  </div>
+
+  <!-- Option B -->
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding:16px;background:#0d1b2a;border-radius:8px;font-family:sans-serif">
+      <div style="margin-bottom:8px">
+        <span style="font-size:11px;background:#1e3a5f;color:#7eb3e0;padding:2px 8px;border-radius:10px">女歌手</span>
+        <span style="font-size:11px;background:#2d4a1e;color:#8fc96e;padding:2px 8px;border-radius:10px;margin-left:4px">熟</span>
+      </div>
+      <div style="font-size:16px;font-weight:bold;color:#e8eaf0;margin-bottom:4px">愛你</div>
+      <div style="font-size:12px;color:#8892a4">王心凌</div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:11px;color:#5a6478">
+        <span>更新：2024/01</span>
+        <div style="display:flex;gap:8px;align-items:center">
+          <button style="font-size:11px;background:#1e3a5f;color:#7eb3e0;border:none;border-radius:6px;padding:3px 8px;cursor:pointer">複製</button>
+          <a style="color:#7eb3e0">播放/連結</a>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B. 底部右側（跟「播放/連結」同排）</h3>
+      <p>動作集中在底部，視覺整齊</p>
+    </div>
+  </div>
+
+  <!-- Option C -->
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding:16px;background:#0d1b2a;border-radius:8px;font-family:sans-serif;position:relative;overflow:hidden">
+      <div style="margin-bottom:8px">
+        <span style="font-size:11px;background:#1e3a5f;color:#7eb3e0;padding:2px 8px;border-radius:10px">女歌手</span>
+        <span style="font-size:11px;background:#2d4a1e;color:#8fc96e;padding:2px 8px;border-radius:10px;margin-left:4px">熟</span>
+      </div>
+      <div style="font-size:16px;font-weight:bold;color:#e8eaf0;margin-bottom:4px">愛你</div>
+      <div style="font-size:12px;color:#8892a4">王心凌</div>
+      <div style="display:flex;justify-content:space-between;margin-top:8px;font-size:11px;color:#5a6478">
+        <span>更新：2024/01</span>
+        <a style="color:#7eb3e0">播放/連結</a>
+      </div>
+      <button style="position:absolute;bottom:0;left:0;right:0;background:rgba(30,58,95,0.9);color:#7eb3e0;border:none;padding:6px;font-size:12px;cursor:pointer;letter-spacing:1px">複製歌名</button>
+    </div>
+    <div class="card-body">
+      <h3>C. Hover 時浮現底部橫條</h3>
+      <p>不佔靜態空間，hover 才出現</p>
+    </div>
+  </div>
+
+</div>
