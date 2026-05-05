@@ -6,7 +6,7 @@
   <title>歌單管理後台</title>
   <style>
     :root{
-      --bg:#0b0e14; --card:#121826; --muted:#9db2ce; --ink:#e6edf7; --acc:#a78bfa;
+      --bg:#0e0606; --card:#1a0909; --muted:#cc9999; --ink:#fce4e4; --acc:#cc3333;
       --danger:#e05c6e;
     }
     *{box-sizing:border-box;margin:0;padding:0}
@@ -15,41 +15,41 @@
 
     /* ── 驗證閘道 ── */
     .auth-gate{display:flex;align-items:center;justify-content:center;min-height:100vh}
-    .auth-box{background:var(--card);border:1px solid #1e293b;border-radius:16px;padding:40px;width:340px;text-align:center}
+    .auth-box{background:var(--card);border:1px solid #3d1515;border-radius:16px;padding:40px;width:340px;text-align:center}
     .auth-box h1{font-size:22px;margin-bottom:24px}
-    .auth-box input{width:100%;padding:10px 14px;background:#0f172a;border:1px solid #273347;color:var(--ink);border-radius:10px;font-size:16px;margin-bottom:12px}
-    .auth-box button{width:100%;padding:12px;background:var(--acc);color:#001812;font-size:16px;font-weight:bold;border:none;border-radius:10px;cursor:pointer}
+    .auth-box input{width:100%;padding:10px 14px;background:#1a0909;border:1px solid #600000;color:var(--ink);border-radius:10px;font-size:16px;margin-bottom:12px}
+    .auth-box button{width:100%;padding:12px;background:var(--acc);color:#fff;font-size:16px;font-weight:bold;border:none;border-radius:10px;cursor:pointer}
     .auth-error{color:var(--danger);font-size:14px;margin-top:8px}
 
     /* ── 版面 ── */
     .admin-wrap{max-width:1200px;margin:0 auto;padding:24px}
     .page-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}
     .page-header h1{font-size:24px}
-    .logout-btn{background:transparent;border:1px solid #253248;color:var(--muted);padding:8px 16px;border-radius:8px;cursor:pointer;font-size:14px}
+    .logout-btn{background:transparent;border:1px solid #600000;color:var(--muted);padding:8px 16px;border-radius:8px;cursor:pointer;font-size:14px}
     .logout-btn:hover{color:var(--ink)}
 
     /* ── 分頁標籤 ── */
-    .tabs{display:flex;gap:8px;margin-bottom:20px;border-bottom:1px solid #1e293b}
+    .tabs{display:flex;gap:8px;margin-bottom:20px;border-bottom:1px solid #3d1515}
     .tab-btn{background:transparent;border:none;color:var(--muted);padding:10px 20px;cursor:pointer;font-size:16px;border-bottom:2px solid transparent;margin-bottom:-1px}
     .tab-btn.active{color:var(--acc);border-bottom-color:var(--acc)}
 
     /* ── 工具列 ── */
     .toolbar{display:flex;gap:10px;align-items:center;margin-bottom:16px;flex-wrap:wrap}
-    .toolbar input[type=search]{background:#0f172a;border:1px solid #273347;color:var(--ink);padding:9px 14px;border-radius:10px;font-size:15px;flex:1;min-width:200px}
+    .toolbar input[type=search]{background:#1a0909;border:1px solid #600000;color:var(--ink);padding:9px 14px;border-radius:10px;font-size:15px;flex:1;min-width:200px}
     .btn{padding:9px 18px;border-radius:10px;border:none;cursor:pointer;font-size:15px;font-weight:600}
-    .btn-primary{background:var(--acc);color:#001812}
+    .btn-primary{background:var(--acc);color:#fff}
     .btn-danger{background:#33141b;border:1px solid #612036;color:#ff9aa2}
-    .btn-ghost{background:transparent;border:1px solid #253248;color:var(--muted)}
+    .btn-ghost{background:transparent;border:1px solid #600000;color:var(--muted)}
     .btn-ghost:hover{color:var(--ink)}
     .btn-sm{padding:5px 12px;font-size:13px;font-weight:500}
 
     /* ── 新增/編輯表單 ── */
-    .form-panel{background:var(--card);border:1px solid #253248;border-radius:14px;padding:20px;margin-bottom:16px}
+    .form-panel{background:var(--card);border:1px solid #600000;border-radius:14px;padding:20px;margin-bottom:16px}
     .form-panel h3{font-size:17px;margin-bottom:16px;color:var(--acc)}
     .form-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
     .form-field{display:flex;flex-direction:column;gap:5px}
     .form-field label{font-size:13px;color:var(--muted)}
-    .form-field input,.form-field select{background:#0f172a;border:1px solid #273347;color:var(--ink);padding:8px 12px;border-radius:8px;font-size:14px}
+    .form-field input,.form-field select{background:#1a0909;border:1px solid #600000;color:var(--ink);padding:8px 12px;border-radius:8px;font-size:14px}
     .form-field.full{grid-column:1/-1}
     .form-actions{display:flex;gap:10px;margin-top:16px}
     .error-msg{color:var(--danger);font-size:13px;margin-top:6px}
@@ -57,24 +57,24 @@
     /* ── 表格 ── */
     .table-wrap{overflow-x:auto}
     table{width:100%;border-collapse:collapse;font-size:14px}
-    thead th{text-align:left;padding:10px 12px;color:var(--muted);border-bottom:1px solid #1e293b;font-weight:600;white-space:nowrap}
-    tbody tr{border-bottom:1px solid #0f172a}
-    tbody tr:hover{background:#0f172a}
+    thead th{text-align:left;padding:10px 12px;color:var(--muted);border-bottom:1px solid #3d1515;font-weight:600;white-space:nowrap}
+    tbody tr{border-bottom:1px solid #1a0909}
+    tbody tr:hover{background:#1a0909}
     tbody td{padding:10px 12px;vertical-align:middle}
-    .tag-chip{display:inline-block;background:#0b2826;border:1px solid #24404a;color:#cee;padding:2px 8px;border-radius:999px;font-size:12px;margin:1px}
+    .tag-chip{display:inline-block;background:#2a0808;border:1px solid #600000;color:#cee;padding:2px 8px;border-radius:999px;font-size:12px;margin:1px}
     .color-dot{display:inline-block;width:14px;height:14px;border-radius:50%;border:1px solid #444;vertical-align:middle;margin-right:6px}
     .action-btns{display:flex;gap:6px;white-space:nowrap}
 
     /* ── 分頁 ── */
     .pagination{display:flex;align-items:center;gap:6px;margin-top:16px;flex-wrap:wrap}
     .pagination span{color:var(--muted);font-size:14px;margin-right:8px}
-    .page-btn{background:#0f172a;border:1px solid #253248;color:var(--muted);padding:5px 10px;border-radius:8px;cursor:pointer;font-size:13px}
-    .page-btn.active{background:var(--acc);color:#001812;border-color:transparent}
+    .page-btn{background:#1a0909;border:1px solid #600000;color:var(--muted);padding:5px 10px;border-radius:8px;cursor:pointer;font-size:13px}
+    .page-btn.active{background:var(--acc);color:#fff;border-color:transparent}
     .page-btn:disabled{opacity:.4;cursor:default}
 
     /* ── Tag 核取方塊 ── */
     .tag-checks{display:flex;flex-wrap:wrap;gap:6px;padding:6px 0}
-    .tag-check-item{display:flex;align-items:center;gap:4px;background:#0f172a;border:1px solid #273347;border-radius:999px;padding:4px 10px;cursor:pointer;font-size:13px}
+    .tag-check-item{display:flex;align-items:center;gap:4px;background:#1a0909;border:1px solid #600000;border-radius:999px;padding:4px 10px;cursor:pointer;font-size:13px}
 
     /* ── 其他 ── */
     .empty{color:var(--muted);text-align:center;padding:40px;font-size:15px}
@@ -248,9 +248,9 @@
               <label>顏色</label>
               <div style="display:flex;gap:8px;align-items:center">
                 <input type="color" x-model="tagForm.color"
-                  style="width:44px;height:36px;padding:2px;border-radius:6px;border:1px solid #273347;background:#0f172a;cursor:pointer" />
-                <input type="text" x-model="tagForm.color" placeholder="#a78bfa"
-                  style="flex:1;background:#0f172a;border:1px solid #273347;color:var(--ink);padding:8px 12px;border-radius:8px;font-size:14px" />
+                  style="width:44px;height:36px;padding:2px;border-radius:6px;border:1px solid #600000;background:#1a0909;cursor:pointer" />
+                <input type="text" x-model="tagForm.color" placeholder="#cc3333"
+                  style="flex:1;background:#1a0909;border:1px solid #600000;color:var(--ink);padding:8px 12px;border-radius:8px;font-size:14px" />
               </div>
             </div>
           </div>
